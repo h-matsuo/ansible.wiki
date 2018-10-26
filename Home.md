@@ -18,3 +18,5 @@ $ . venv/bin/activate && . hacking/env-setup
 ```sh
 $ test/runner/ansible-test integration --docker ubuntu1604 -v rabbitmq_vhost_limits
 ```
+
+参考：[Integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html)
