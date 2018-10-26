@@ -1,1 +1,20 @@
-Welcome to the ansible wiki!
+### 開発環境のセットアップ
+
+```sh
+# 初回
+$ python3 -m venv venv
+$ . venv/bin/activate
+$ pip install -r requirements.txt
+$ . hacking/env-setup
+
+# 次回以降
+$ . venv/bin/activate && . hacking/env-setup
+```
+
+参考：[Ansible module development: getting started](https://docs.ansible.com/ansible/latest/dev_guide/developing_modules_general.html)
+
+### 開発したモジュールのテスト
+
+```sh
+$ test/runner/ansible-test integration --docker ubuntu1604 -v rabbitmq_vhost_limits
+```
