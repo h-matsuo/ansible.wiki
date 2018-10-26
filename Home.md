@@ -13,6 +13,12 @@ $ . venv/bin/activate && . hacking/env-setup
 
 参考：[Ansible module development: getting started](https://docs.ansible.com/ansible/latest/dev_guide/developing_modules_general.html)
 
+
+### 開発プロセス
+
+[The Ansible Development Process](https://docs.ansible.com/ansible/latest/community/development_process.html) を参照
+
+
 ### 開発したモジュールのテスト
 
 ```sh
