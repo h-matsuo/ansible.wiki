@@ -19,7 +19,20 @@ $ . venv/bin/activate && . hacking/env-setup
 [The Ansible Development Process](https://docs.ansible.com/ansible/latest/community/development_process.html) を参照
 
 
-### 開発したモジュールのテスト
+### モジュールのフォーマット
+
+[Module format and documentation](https://docs.ansible.com/ansible/latest/dev_guide/developing_modules_documenting.html#developing-modules-documenting) を参照
+
+書いたドキュメントは以下のコマンドでビルド可能：
+
+```sh
+pip install -U Sphinx
+cd ansible/docs/docsite/
+MODULES=rabbitmq_vhost_limits make webdocs
+open _build/html/modules/rabbitmq_vhost_limits_module.html
+```
+
+### モジュールのテスト
 
 ```sh
 $ test/runner/ansible-test integration --docker ubuntu1604 -v rabbitmq_vhost_limits
