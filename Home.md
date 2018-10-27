@@ -27,7 +27,7 @@ $ . venv/bin/activate && . hacking/env-setup
 
 ```sh
 pip install -U Sphinx
-cd ansible/docs/docsite/
+cd docs/docsite/
 MODULES=rabbitmq_vhost_limits make webdocs
 open _build/html/modules/rabbitmq_vhost_limits_module.html
 ```
