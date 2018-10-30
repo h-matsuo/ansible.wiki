@@ -16,7 +16,9 @@ $ . venv/bin/activate && . hacking/env-setup
 
 ### 開発プロセス
 
-[The Ansible Development Process](https://docs.ansible.com/ansible/latest/community/development_process.html) を参照
+[Ansibullbot への適切な指示](https://docs.ansible.com/ansible/latest/community/development_process.html#ansibullbot) が必要
+
+[Ansible Community Guide](https://docs.ansible.com/ansible/latest/community/) も参照
 
 
 ### モジュールのフォーマット
